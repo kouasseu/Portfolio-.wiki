@@ -1,0 +1,12 @@
+Welcome to the Portfolio- wiki! Vladimir DJAMENI KOUASSEU
+
+Architecte Infrastructure et Cybersécurité IAM Portfolio
+
+j’accompagne les organisations dans la sécurisation de leurs accès, identités et la construction des environnements critiques”
+
+Consultant en infrastructure IT et cybersécurité, certifié Wallix, VMware, Linux, stockage et ITIL, j’accompagne les organisations dans la sécurisation de leurs accès, identités et environnements critiques. Mon expertise couvre l’IAM, la virtualisation (incluant Kubernetes), le stockage (bloc et fichier) et l’administration système Linux, avec une approche rigoureuse orientée conformité, performance et résilience.”
+
+Chaque projet est une nouvelle aventure. Voici quelques réalisations récentes qui illustrent mon approche et mon expertise.”
+
+
+
